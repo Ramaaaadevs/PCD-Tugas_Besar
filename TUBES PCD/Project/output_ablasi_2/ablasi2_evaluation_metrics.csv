@@ -1,3 +1,4 @@
 Model,Filename,IoU,Precision,Recall,Dice,Time_sec
-Ablasi 2 (Tanpa Morfologi & Feathering),gymnas_2.png,,,,,0.21066530000007333
-Ablasi 2 (Tanpa Morfologi & Feathering),hafiz_1.jpg,,,,,0.2767856130000155
+Ablasi 2 (Tanpa Morfologi & Feathering),IMG_20261123_180231.jpg,,,,,0.2711953339999127
+Ablasi 2 (Tanpa Morfologi & Feathering),IMG_20261123_180300.jpg,,,,,0.2787495590000617
+Ablasi 2 (Tanpa Morfologi & Feathering),IMG_20261123_180335.jpg,,,,,0.26811756300003253

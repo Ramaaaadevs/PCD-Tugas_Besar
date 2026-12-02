@@ -1,0 +1,5 @@
+Skenario,Jumlah Uji,Mean IoU,Mean Precision,Mean Recall,Mean Dice,Waktu Rata-rata (ms)
+Baseline (Color Thresholding LAB/HSV),3,,,,,262.591432000022
+Ablasi 1 (Tanpa Sobel & Tanpa Feathering),3,,,,,194.2306573333402
+Ablasi 2 (Tanpa Morfologi & Tanpa Feathering),3,,,,,197.42644433335954
+Metode Usulan (Full Hybrid Pipeline),3,,,,,227.45137099999133

@@ -1,3 +1,6 @@
 Model,Filename,IoU,Precision,Recall,Dice,Time_sec
-Metode Usulan (Full Hybrid),gymnas_2.png,,,,,0.323490993000064
-Metode Usulan (Full Hybrid),hafiz_1.jpg,,,,,0.1583580300000449
+Metode Usulan (Full Hybrid Pipeline),IMG_20261123_180231.jpg,,,,,0.12560423500008255
+Metode Usulan (Full Hybrid Pipeline),gymnas_2.png,,,,,0.09557320100020661
+Metode Usulan (Full Hybrid Pipeline),dimas_2.jpeg,,,,,0.07805244300016057
+Metode Usulan (Full Hybrid Pipeline),diwan_2.jpeg,,,,,0.07312197200008086
+Metode Usulan (Full Hybrid Pipeline),hafiz_1.jpg,,,,,0.09283688000004986

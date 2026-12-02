@@ -1,0 +1,3 @@
+Model,Jumlah Uji,Mean IoU,Mean Precision,Mean Recall,Mean Dice,Waktu Rata-rata (ms)
+Baseline (Color Thresholding LAB/HSV),5,,,,,67.03136479991372
+Metode Usulan (Full Hybrid Pipeline),5,,,,,93.03774620011609

@@ -1,3 +1,6 @@
 Model,Filename,IoU,Precision,Recall,Dice,Time_sec
-Baseline (HSV),gymnas_2.png,,,,,0.07332320700004402
-Baseline (HSV),hafiz_1.jpg,,,,,0.07488606200001868
+Baseline (Color Thresholding LAB/HSV),IMG_20261123_180231.jpg,,,,,0.11474427899975126
+Baseline (Color Thresholding LAB/HSV),gymnas_2.png,,,,,0.05205055300029926
+Baseline (Color Thresholding LAB/HSV),dimas_2.jpeg,,,,,0.05475979399989228
+Baseline (Color Thresholding LAB/HSV),diwan_2.jpeg,,,,,0.051348701999813784
+Baseline (Color Thresholding LAB/HSV),hafiz_1.jpg,,,,,0.062253495999812

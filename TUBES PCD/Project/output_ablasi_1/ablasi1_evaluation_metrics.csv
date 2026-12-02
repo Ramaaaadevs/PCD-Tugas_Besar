@@ -1,3 +1,4 @@
 Model,Filename,IoU,Precision,Recall,Dice,Time_sec
-Ablasi 1 (Tanpa Sobel),gymnas_2.png,,,,,0.1880719369999042
-Ablasi 1 (Tanpa Sobel),hafiz_1.jpg,,,,,0.27998282099997596
+Ablasi 1 (Tanpa Sobel),IMG_20261123_180231.jpg,,,,,0.18923494399996343
+Ablasi 1 (Tanpa Sobel),IMG_20261123_180300.jpg,,,,,0.19474398500005918
+Ablasi 1 (Tanpa Sobel),IMG_20261123_180335.jpg,,,,,0.20360229399989294
