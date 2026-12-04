@@ -54,9 +54,7 @@ def find_project_dir() -> Path | None:
     return None
 
 
-# ==============================================================================
-# IMPLEMENTASI TEKNIS PIPELINE PENGOLAHAN CITRA DIGITAL
-# ==============================================================================
+# Fungsi tahapan pengolahan citra digital
 
 def standardize_image(
     image: np.ndarray,
@@ -315,13 +313,11 @@ def encode_image(img_bgr: np.ndarray, ext: str = ".jpg") -> bytes:
     return buf.tobytes() if ok else b""
 
 
-# ==============================================================================
-# ANTARMUKA STREAMLIT (SIMPEL & LANGSUNG)
-# ==============================================================================
+# Tampilan aplikasi Streamlit
 
 st.title("Otomatisasi Penggantian Latar Belakang Pasfoto Formal")
 st.caption(
-    "Kelompok Cihuy (RA-08) · Pengolahan Citra Digital (IF25-40410) · "
+    "Kelompok Cihuy (RA-08) | Pengolahan Citra Digital (IF25-40410) | "
     "Segmentasi Warna CIELAB/HSV & Deteksi Tepi Sobel"
 )
 
@@ -394,18 +390,18 @@ params = {
 col_up, col_sample = st.columns([3, 2])
 with col_up:
     uploaded_file = st.file_uploader(
-        "Unggah pasfoto (JPG / PNG) — atau gunakan sampel dataset di samping",
+        "Unggah pasfoto (JPG / PNG) atau pilih sampel dataset di samping",
         type=["jpg", "jpeg", "png", "webp"],
     )
 
 sample_labels = {
-    "47.jpg": "47.jpg — Kemeja Hijau Sage (Testing Set)",
-    "6.jpg": "6.jpg — Kaos Hitam Latar Polos (Testing Set)",
-    "5.jpg": "5.jpg — Kaos Hitam + Tali Dinding (Testing Set)",
-    "46.jpg": "46.jpg — Kemeja Hijau Sage + Tas (Testing Set)",
-    "50.jpg": "50.jpg — Kemeja Hijau Sage Kontras (Testing Set)",
-    "7.jpg": "7.jpg — Kasus Batas: Kemeja Putih di Tembok Putih",
-    "9.jpg": "9.jpg — Kasus Batas: Latar Pintu Kayu & Gorden",
+    "47.jpg": "47.jpg (Kemeja Hijau Sage - Testing Set)",
+    "6.jpg": "6.jpg (Kaos Hitam Latar Polos - Testing Set)",
+    "5.jpg": "5.jpg (Kaos Hitam + Tali Dinding - Testing Set)",
+    "46.jpg": "46.jpg (Kemeja Hijau Sage + Tas - Testing Set)",
+    "50.jpg": "50.jpg (Kemeja Hijau Sage Kontras - Testing Set)",
+    "7.jpg": "7.jpg (Kasus Batas: Kemeja Putih di Tembok Putih)",
+    "9.jpg": "9.jpg (Kasus Batas: Latar Pintu Kayu & Gorden)",
 }
 
 selected_sample_path: Path | None = None
@@ -481,7 +477,7 @@ with tab_utama:
             st.metric("IoU (vs Ground Truth)", f"{m['IoU']:.4f}")
             st.metric("F1-Score", f"{m['F1-Score']:.4f}")
             st.caption(
-                f"Precision: `{m['Precision']:.4f}` · Recall: `{m['Recall']:.4f}`"
+                f"Precision: `{m['Precision']:.4f}` | Recall: `{m['Recall']:.4f}`"
             )
 
         st.divider()
@@ -566,7 +562,7 @@ with tab_komparasi:
             if gt_mask is not None:
                 m_sc = compute_metrics(r_sc["fg_mask"], gt_mask)
                 st.caption(
-                    f"IoU: `{m_sc['IoU']:.4f}` · F1: `{m_sc['F1-Score']:.4f}` · `{r_sc['time_ms']:.1f} ms`"
+                    f"IoU: `{m_sc['IoU']:.4f}` | F1: `{m_sc['F1-Score']:.4f}` | `{r_sc['time_ms']:.1f} ms`"
                 )
             else:
                 st.caption(f"Waktu: `{r_sc['time_ms']:.1f} ms`")
